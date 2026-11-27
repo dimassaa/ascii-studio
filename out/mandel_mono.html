@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASCII Studio — Mandelbrot</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #07090f; }
+  body { min-height: 100vh; display: flex; flex-direction: column;
+          align-items: center; justify-content: center; gap: 14px;
+          padding: 16px; box-sizing: border-box; }
+  .screen { background: #07090f; padding: 18px 22px; border-radius: 6px;
+             box-shadow: 0 0 0 1px #1b2233, 0 24px 60px rgba(0,0,0,.55);
+             max-width: 100%; overflow-x: auto; }
+  pre { margin: 0; color: #c9d1d9; white-space: pre; letter-spacing: 0;
+         font-family: "DejaVu Sans Mono", "Cascadia Mono", "SFMono-Regular", Menlo, monospace;
+         font-size: 12px; line-height: 1.0; }
+  .caption { color: #5d6b85; font: 12px/1.4 "DejaVu Sans Mono", monospace;
+              letter-spacing: .08em; text-transform: uppercase; }
+  .caption b { color: #8fa4c8; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="screen"><pre id="screen">
+
+
+
+
+
+                                             .
+                                           ...:...
+                                          .....::...
+                                        ......:+-....
+                                     .......=@@@@*.....
+                                  ..........+@@@@-.........
+                               ....::--.:@-@@@@@@@@=+:....:..
+                             .......:@@@@@@@@@@@@@@@@@@-@@:..
+                   ..............::-=@@@@@@@@@@@@@@@@@@@@:....
+                 ........-.......-+@@@@@@@@@@@@@@@@@@@@@@@:-=.
+                .....:::::-:....--@@@@@@@@@@@@@@@@@@@@@@@@@:..
+              .......:-@@@@@@+::%@@@@@@@@@@@@@@@@@@@@@@@@@@@:.
+         .......:..:=@@@@@@@@@@#@@@@@@@@@@@@@@@@@@@@@@@@@@@:..
+    ............:-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@...
+    ............:-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@...
+         .......:..:=@@@@@@@@@@#@@@@@@@@@@@@@@@@@@@@@@@@@@@:..
+              .......:-@@@@@@+::%@@@@@@@@@@@@@@@@@@@@@@@@@@@:.
+                .....:::::-:....--@@@@@@@@@@@@@@@@@@@@@@@@@:..
+                 ........-.......-+@@@@@@@@@@@@@@@@@@@@@@@:-=.
+                   ..............::-=@@@@@@@@@@@@@@@@@@@@:....
+                             .......:@@@@@@@@@@@@@@@@@@-@@:..
+                               ....::--.:@-@@@@@@@@=+:....:..
+                                  ..........+@@@@-.........
+                                     .......=@@@@*.....
+                                        ......:+-....
+                                          .....::...
+                                           ...:...
+                                             .
+
+
+
+
+
+
+</pre></div>
+<div class="caption">100×40 cells</div>
+
+</body>
+</html>
